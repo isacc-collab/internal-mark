@@ -1,0 +1,18 @@
+{
+  "name": "college-internal-results",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student Internal Marks Portal configured for Vercel deployment with serverless API and live MySQL integration",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "vercel-dev": "vercel dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "mysql2": "^3.11.3"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
